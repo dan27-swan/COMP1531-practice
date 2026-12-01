@@ -1,0 +1,33 @@
+{
+  "topic": "05",
+  "title": "Writing Unit Tests",
+  "order": ["q1", "q2", "q3"],
+  "problems": {
+    "q1": {"name": "shipping", "title": "100% coverage", "type": "tests", "difficulty": "★",
+           "student_files": ["q1_shipping.test.ts"],
+           "coverage": {"files": ["q1_shipping.ts"], "min": {"statements": 100, "branches": 100, "functions": 100, "lines": 100}},
+           "manual": ["one call to the function under test per test(...)"]},
+    "q2": {"name": "password", "title": "Catch the buggy password checkers", "type": "tests", "difficulty": "★★",
+           "student_files": ["q2_password.test.ts"], "scratch_files": ["q2_password.ts"],
+           "mutants": [
+             {"id": 1, "file": "05/q2/m1.ts", "target": "q2_password.ts", "hint": "a boundary on the minimum length"},
+             {"id": 2, "file": "05/q2/m2.ts", "target": "q2_password.ts", "hint": "one of the six rules isn't checked at all"},
+             {"id": 3, "file": "05/q2/m3.ts", "target": "q2_password.ts", "hint": "the order of the problems"},
+             {"id": 4, "file": "05/q2/m4.ts", "target": "q2_password.ts", "hint": "which characters count as a digit"},
+             {"id": 5, "file": "05/q2/m5.ts", "target": "q2_password.ts", "hint": "a boundary in strength()"},
+             {"id": 6, "file": "05/q2/m6.ts", "target": "q2_password.ts", "hint": "what strength() requires for 'strong'"},
+             {"id": 7, "file": "05/q2/m7.ts", "target": "q2_password.ts", "hint": "how many problems get reported"}
+           ]},
+    "q3": {"name": "library", "title": "Test a stateful module", "type": "tests", "difficulty": "★★",
+           "student_files": ["q3_library.test.ts"], "scratch_files": ["q3_library.ts"],
+           "mutants": [
+             {"id": 1, "file": "05/q3/m1.ts", "target": "q3_library.ts", "hint": "the very first id"},
+             {"id": 2, "file": "05/q3/m2.ts", "target": "q3_library.ts", "hint": "what clear() resets"},
+             {"id": 3, "file": "05/q3/m3.ts", "target": "q3_library.ts", "hint": "borrowing a book twice"},
+             {"id": 4, "file": "05/q3/m4.ts", "target": "q3_library.ts", "hint": "returning a book twice"},
+             {"id": 5, "file": "05/q3/m5.ts", "target": "q3_library.ts", "hint": "what listAvailable() leaves out"},
+             {"id": 6, "file": "05/q3/m6.ts", "target": "q3_library.ts", "hint": "a title made only of spaces"},
+             {"id": 7, "file": "05/q3/m7.ts", "target": "q3_library.ts", "hint": "the exact error message for a missing book"}
+           ]}
+  }
+}

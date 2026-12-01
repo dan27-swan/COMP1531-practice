@@ -1,0 +1,246 @@
+{
+ "topic": "11",
+ "title": "Mock exam",
+ "order": [
+  "mcq",
+  "short",
+  "q21",
+  "q22",
+  "q23",
+  "q24",
+  "q25"
+ ],
+ "problems": {
+  "mcq": {
+   "name": "multiple_choice",
+   "title": "Q1-15 multiple choice (30 marks)",
+   "type": "written",
+   "difficulty": "★★",
+   "style": "mcq",
+   "answer_file": "mcq.md",
+   "parts": [
+    {
+     "id": "1",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "732c26176f079882"
+     ]
+    },
+    {
+     "id": "2",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "844b2e6a41a4b7f1"
+     ]
+    },
+    {
+     "id": "3",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "a239e61bce713a0c"
+     ]
+    },
+    {
+     "id": "4",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "35b0fca194f64730"
+     ]
+    },
+    {
+     "id": "5",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "4b5701501d427f12"
+     ]
+    },
+    {
+     "id": "6",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "e2223ae346317ff3"
+     ]
+    },
+    {
+     "id": "7",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "e4cc8405608ca539"
+     ]
+    },
+    {
+     "id": "8",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "05c042d6df006496"
+     ]
+    },
+    {
+     "id": "9",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "a759869c1d657a37"
+     ]
+    },
+    {
+     "id": "10",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "125ffdc525a0cc94"
+     ]
+    },
+    {
+     "id": "11",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "034e222191ea4070"
+     ]
+    },
+    {
+     "id": "12",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "880c770127b30b03"
+     ]
+    },
+    {
+     "id": "13",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "b3ba237d48e9e180"
+     ]
+    },
+    {
+     "id": "14",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "5176f2b41228787d"
+     ]
+    },
+    {
+     "id": "15",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "f779e65029cb6d21"
+     ]
+    }
+   ]
+  },
+  "short": {
+   "name": "short_answers",
+   "title": "Q16-20 short answers (20 marks)",
+   "type": "short",
+   "difficulty": "★★",
+   "answer_files": [
+    "q16.md",
+    "q17.md",
+    "q18.md",
+    "q19.md",
+    "q20.md"
+   ]
+  },
+  "q21": {
+   "name": "assorted",
+   "title": "Q21 problem solving (10 marks)",
+   "type": "code",
+   "difficulty": "★★",
+   "student_files": [
+    "q21/assorted.ts"
+   ],
+   "autotests": [
+    "q21/autotests/assorted.test.ts"
+   ]
+  },
+  "q22": {
+   "name": "marks",
+   "title": "Q22 marks file with exceptions (10 marks)",
+   "type": "code",
+   "difficulty": "★★",
+   "student_files": [
+    "q22/marks.ts"
+   ],
+   "autotests": [
+    "q22/autotests/marks.test.ts"
+   ]
+  },
+  "q23": {
+   "name": "events",
+   "title": "Q23 events API from swagger (10 marks)",
+   "type": "server",
+   "difficulty": "★★★",
+   "student_files": [
+    "q23/events.ts",
+    "q23/server.ts"
+   ],
+   "server": "q23/server.ts",
+   "unit_tests": [
+    "q23/autotests/events.test.ts"
+   ],
+   "server_tests": [
+    {
+     "test": "q23/autotests/server.test.ts"
+    }
+   ]
+  },
+  "q24": {
+   "name": "loyalty",
+   "title": "Q24 loyalty points: 100% coverage (10 marks)",
+   "type": "tests",
+   "difficulty": "★★",
+   "student_files": [
+    "q24/loyalty.test.ts"
+   ],
+   "coverage": {
+    "files": [
+     "q24/loyalty.ts"
+    ],
+    "min": {
+     "statements": 100,
+     "branches": 100,
+     "functions": 100,
+     "lines": 100
+    }
+   },
+   "manual": [
+    "one call to the function under test per test(...)"
+   ]
+  },
+  "q25": {
+   "name": "parking",
+   "title": "Q25 parking server: 100% HTTP coverage (10 marks)",
+   "type": "http-tests",
+   "difficulty": "★★",
+   "student_files": [
+    "q25/server.test.ts"
+   ],
+   "server": "q25/server.ts",
+   "coverage": {
+    "files": [
+     "q25/server.ts",
+     "q25/parking.ts"
+    ],
+    "min": {
+     "statements": 100
+    }
+   },
+   "manual": [
+    "tests go through HTTP only (no importing parking.ts)"
+   ]
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "topic": "02",
+  "title": "Functions, Callbacks and map/filter/reduce",
+  "order": ["q1", "q2", "q3"],
+  "problems": {
+    "q1": {"name": "orders", "title": "Orders without loops", "type": "code", "difficulty": "★",
+           "student_files": ["q1_orders.ts"], "autotests": ["autotests/q1.test.ts"],
+           "forbid": [{"pattern": "\\b(for|while)\\b", "message": "no for/while loops in this question"}]},
+    "q2": {"name": "my_array", "title": "Build map, filter and reduce yourself", "type": "code", "difficulty": "★★",
+           "student_files": ["q2_my_array.ts"], "autotests": ["autotests/q2.test.ts"],
+           "forbid": [{"pattern": "\\.\\s*(map|filter|reduce|find|forEach)\\s*\\(", "message": "don't use the built-in array methods in this question"}]},
+    "q3": {"name": "factories", "title": "Function factories", "type": "code", "difficulty": "★★",
+           "student_files": ["q3_factories.ts"], "autotests": ["autotests/q3.test.ts"]}
+  }
+}

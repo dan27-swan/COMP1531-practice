@@ -1,0 +1,19 @@
+{
+  "topic": "03",
+  "title": "TypeScript",
+  "order": ["q1", "q2", "q3"],
+  "problems": {
+    "q1": {"name": "inventory", "title": "Add the types", "type": "code", "difficulty": "★",
+           "student_files": ["q1_inventory.ts"], "autotests": ["autotests/q1.test.ts"],
+           "typecheck_also": ["autotests/q1.test.ts"],
+           "forbid": [{"pattern": "\\bany\\b|@ts-ignore|@ts-expect-error|as\\s+unknown\\s+as", "message": "no any / @ts-ignore / as unknown as"}]},
+    "q2": {"name": "players", "title": "Every type error is a bug", "type": "code", "difficulty": "★★",
+           "student_files": ["q2_players.ts"], "autotests": ["autotests/q2.test.ts"],
+           "typecheck_also": ["autotests/q2.test.ts"],
+           "forbid": [{"pattern": "\\bany\\b|@ts-ignore|@ts-expect-error|team!", "message": "no any / @ts-ignore / team!"}]},
+    "q3": {"name": "shapes", "title": "Unions, literals and narrowing", "type": "code", "difficulty": "★★",
+           "student_files": ["q3_shapes.ts"], "autotests": ["autotests/q3.test.ts"],
+           "typecheck_also": ["autotests/q3.test.ts"],
+           "forbid": [{"pattern": "\\bany\\b|@ts-ignore|@ts-expect-error", "message": "no any / @ts-ignore"}]}
+  }
+}

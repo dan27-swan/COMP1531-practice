@@ -1,0 +1,14 @@
+{
+  "topic": "04",
+  "title": "Exceptions",
+  "order": ["q1", "q2", "q3"],
+  "problems": {
+    "q1": {"name": "accounts", "title": "Validate, then throw", "type": "code", "difficulty": "★",
+           "student_files": ["q1_accounts.ts"], "autotests": ["autotests/q1.test.ts"]},
+    "q2": {"name": "errors", "title": "From exceptions to status codes", "type": "code", "difficulty": "★★",
+           "student_files": ["q2_errors.ts"], "autotests": ["autotests/q2.test.ts"]},
+    "q3": {"name": "settings", "title": "EAFP with files", "type": "code", "difficulty": "★★",
+           "student_files": ["q3_settings.ts"], "autotests": ["autotests/q3.test.ts"],
+           "forbid": [{"pattern": "existsSync", "message": "use try/catch (EAFP) instead of fs.existsSync"}]}
+  }
+}

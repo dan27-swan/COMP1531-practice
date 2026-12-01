@@ -1,0 +1,86 @@
+openapi: 3.0.3
+info:
+  title: Events API
+  version: 1.0.0
+  description: Create events and sell tickets. Every error body is { error: string }.
+paths:
+  /clear:
+    delete:
+      summary: Remove all events and tickets, and reset all ids
+      responses:
+        '200': { description: OK }
+  /events:
+    post:
+      summary: Create an event
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                title: { type: string, example: COMP1531 revision }
+                seats: { type: integer, minimum: 1, maximum: 1000, example: 100 }
+      responses:
+        '200':
+          description: Created
+          content:
+            application/json:
+              schema: { type: object, properties: { eventId: { type: integer } } }
+        '400': { description: Invalid title, or Invalid seats (checked in that order) }
+    get:
+      summary: List events in creation order
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  events:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        eventId: { type: integer }
+                        title: { type: string }
+                        seatsLeft: { type: integer }
+  /events/{eventId}:
+    parameters:
+      - { name: eventId, in: path, required: true, schema: { type: integer } }
+    get:
+      summary: View one event
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  eventId: { type: integer }
+                  title: { type: string }
+                  seatsLeft: { type: integer }
+                  attendees: { type: array, items: { type: string }, description: 'unique buyer names, A to Z' }
+        '404': { description: No such event }
+  /events/{eventId}/tickets:
+    parameters:
+      - { name: eventId, in: path, required: true, schema: { type: integer } }
+    post:
+      summary: Buy tickets
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name: { type: string, example: Rani }
+                count: { type: integer, minimum: 1, maximum: 10, example: 2 }
+      responses:
+        '200':
+          description: Bought
+          content:
+            application/json:
+              schema: { type: object, properties: { ticketIds: { type: array, items: { type: integer } } } }
+        '404': { description: No such event (checked first) }
+        '400': { description: Invalid name, Invalid count, or Not enough seats (checked in that order) }

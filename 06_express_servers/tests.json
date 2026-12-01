@@ -1,0 +1,27 @@
+{
+  "topic": "06",
+  "title": "Express Servers",
+  "order": ["q1", "q2", "q3", "q4"],
+  "problems": {
+    "q1": {"name": "basics", "title": "params, query and body", "type": "server", "difficulty": "★",
+           "student_files": ["q1_server.ts"], "server": "q1_server.ts",
+           "server_tests": [{"test": "autotests/q1_server.test.ts"}]},
+    "q2": {"name": "gym", "title": "Gym classes API from a swagger file", "type": "server", "difficulty": "★★",
+           "student_files": ["q2_gym.ts", "q2_server.ts"], "server": "q2_server.ts",
+           "unit_tests": ["autotests/q2_gym.test.ts"],
+           "server_tests": [{"test": "autotests/q2_server.test.ts"}]},
+    "q3": {"name": "notes", "title": "Notes API with authentication", "type": "server", "difficulty": "★★★",
+           "student_files": ["q3_notes.ts", "q3_server.ts"], "server": "q3_server.ts",
+           "unit_tests": ["autotests/q3_notes.test.ts"],
+           "server_tests": [{"test": "autotests/q3_server.test.ts"}]},
+    "q4": {"name": "persist", "title": "Make it persist", "type": "server", "difficulty": "★★",
+           "student_files": ["q4_server.ts"], "server": "q4_server.ts",
+           "env": {"DATA_FILE": "{tmp}/q4_data.json"},
+           "server_tests": [
+             {"test": "autotests/q4_a.test.ts", "label": "phase a (fresh)"},
+             {"test": "autotests/q4_b.test.ts", "label": "phase b (after restart)", "restart": true},
+             {"test": "autotests/q4_c.test.ts", "label": "phase c (after restart)", "restart": true},
+             {"test": "autotests/q4_d.test.ts", "label": "phase d (after restart)", "restart": true}
+           ]}
+  }
+}

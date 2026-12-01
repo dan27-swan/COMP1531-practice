@@ -1,0 +1,15 @@
+{
+  "topic": "10",
+  "title": "Short answers",
+  "order": ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8"],
+  "problems": {
+    "q1": {"name": "design", "title": "Design principles: identify and refactor (4 marks)", "type": "short", "difficulty": "★★", "answer_files": ["q1_design.md"]},
+    "q2": {"name": "requirement", "title": "A requirement statement (4 marks)", "type": "short", "difficulty": "★", "answer_files": ["q2_requirement.md"]},
+    "q3": {"name": "user_stories", "title": "Critique user stories with INVEST (4 marks)", "type": "short", "difficulty": "★★", "answer_files": ["q3_user_stories.md"]},
+    "q4": {"name": "coverage_validation", "title": "Coverage vs validation (3 marks)", "type": "short", "difficulty": "★★", "answer_files": ["q4_coverage_validation.md"]},
+    "q5": {"name": "pipeline", "title": "Fix a team's process with CI/CD (4 marks)", "type": "short", "difficulty": "★★", "answer_files": ["q5_pipeline.md"]},
+    "q6": {"name": "types_vs_tests", "title": "\"TypeScript means we don't need tests\" (3 marks)", "type": "short", "difficulty": "★", "answer_files": ["q6_types_vs_tests.md"]},
+    "q7": {"name": "state_machine", "title": "Model a library book's lifecycle (4 marks)", "type": "short", "difficulty": "★★", "answer_files": ["q7_state_machine.md"]},
+    "q8": {"name": "agile_or_waterfall", "title": "Choose a process for two projects (4 marks)", "type": "short", "difficulty": "★★", "answer_files": ["q8_agile_or_waterfall.md"]}
+  }
+}

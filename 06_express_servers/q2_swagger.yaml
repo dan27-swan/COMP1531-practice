@@ -1,0 +1,132 @@
+openapi: 3.0.3
+info:
+  title: Gym Classes API
+  version: 1.0.0
+  description: Book and manage group fitness classes. Every error body is { error: string }.
+paths:
+  /clear:
+    delete:
+      summary: Remove every class and booking, and reset ids
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { type: object, example: {} }
+  /classes:
+    post:
+      summary: Create a class
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name: { type: string, example: Spin }
+                capacity: { type: integer, minimum: 1, maximum: 50, example: 12 }
+      responses:
+        '200':
+          description: Created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  classId: { type: integer, example: 1 }
+        '400':
+          description: >
+            Invalid name (not a string, or blank), Invalid capacity (not an integer from 1 to 50),
+            or Class already exists (same name, ignoring case and surrounding spaces). Checked in that order.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+    get:
+      summary: List every class in creation order
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  classes:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        classId: { type: integer, example: 1 }
+                        name: { type: string, example: Spin }
+                        spotsLeft: { type: integer, example: 11 }
+  /classes/{classId}:
+    parameters:
+      - { name: classId, in: path, required: true, schema: { type: integer } }
+    delete:
+      summary: Remove a class
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema: { type: object, example: {} }
+        '404':
+          description: No such class
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+  /classes/{classId}/bookings:
+    parameters:
+      - { name: classId, in: path, required: true, schema: { type: integer } }
+    post:
+      summary: Book a member into a class
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                member: { type: string, example: z5555555 }
+      responses:
+        '200':
+          description: Booked
+          content:
+            application/json:
+              schema: { type: object, example: {} }
+        '404':
+          description: No such class (checked first)
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+        '400':
+          description: Invalid member (not a string, or blank), Already booked, or Class is full. Checked in that order.
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+    delete:
+      summary: Cancel a member's booking
+      parameters:
+        - { name: member, in: query, required: true, schema: { type: string } }
+      responses:
+        '200':
+          description: Cancelled
+          content:
+            application/json:
+              schema: { type: object, example: {} }
+        '404':
+          description: No such class (checked first)
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+        '400':
+          description: Not booked
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Error' }
+components:
+  schemas:
+    Error:
+      type: object
+      properties:
+        error: { type: string, example: No such class }

@@ -1,0 +1,63 @@
+# 09 q5 - Numbers, classifications and status codes
+# Put each answer after the ')' on its line. Formats are in brackets.
+# Check: python3 check.py 09 q5
+
+# a) Cyclomatic complexity of: `function f(x) { if (x > 0) { return 'pos'; } return 'non-pos'; }`   [a number]
+a) 
+
+# b) Cyclomatic complexity of: `function g(arr) { let n = 0; for (const x of arr) { if (x % 2 === 0) { n++; } } return n; }`   [a number]
+b) 
+
+# c) Cyclomatic complexity of: `function h(d) { switch (d) { case 'sat': return 'weekend'; case 'sun': return 'weekend'; case 'mon': return 'start'; default: return 'weekday'; } }`   [a number]
+c) 
+
+# d) Cyclomatic complexity of a function with `if / else if / else if / else` (and nothing else that branches)   [a number]
+d) 
+
+# e) A control flow graph has 9 edges and 7 nodes. What is V(G)?   [a number]
+e) 
+
+# f) `function fee(age, student) { let f = 20; if (age < 18) { f = 10; } if (student) { f = f - 5; } return f; }` What is the fewest tests that give 100% **statement** coverage?   [a number]
+f) 
+
+# g) Same `fee` function: the fewest tests that give 100% **branch** coverage?   [a number]
+g) 
+
+# h) Functional (F) or non-functional (N)? "Users shall be able to reset their password by email."   [F or N]
+h) 
+
+# i) F or N? "The search page shall return results within 1 second for 95% of queries."   [F or N]
+i) 
+
+# j) F or N? "The system shall be available 99.9% of the time."   [F or N]
+j) 
+
+# k) F or N? "Tutors shall be able to export marks as a CSV file."   [F or N]
+k) 
+
+# l) F or N? "The app shall be fully usable with a screen reader."   [F or N]
+l) 
+
+# m) Status code: `POST /classes` with `capacity: 'abc'`   [a status code]
+m) 
+
+# n) Status code: `GET /notes` with an expired token   [a status code]
+n) 
+
+# o) Status code: `DELETE /classes/99`, class 99 doesn't exist, and the spec says to use the 'not found' code   [a status code]
+o) 
+
+# p) Status code: a student (valid token) asks to delete a course they don't own   [a status code]
+p) 
+
+# q) Verification or validation? Running the unit tests to check the code meets its specification.   [verification / validation]
+q) 
+
+# r) Verification or validation? Showing a prototype to customers to see whether it meets their needs.   [verification / validation]
+r) 
+
+# s) Verification or validation? User acceptance testing.   [verification / validation]
+s) 
+
+# t) Verification or validation? Checking the code type-checks with `tsc`.   [verification / validation]
+t) 

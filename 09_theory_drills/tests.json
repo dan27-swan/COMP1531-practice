@@ -1,0 +1,617 @@
+{
+ "topic": "09",
+ "title": "Theory drills",
+ "order": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5"
+ ],
+ "problems": {
+  "q1": {
+   "name": "process",
+   "title": "Process, git, npm and teamwork",
+   "type": "written",
+   "difficulty": "★★",
+   "style": "mcq",
+   "answer_file": "q1_process.md",
+   "parts": [
+    {
+     "id": "1",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "a94ecf9e5bfe95ab"
+     ]
+    },
+    {
+     "id": "2",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "927f0992023cb162"
+     ]
+    },
+    {
+     "id": "3",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "2a68fb9ed9b9de0d"
+     ]
+    },
+    {
+     "id": "4",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "0b3663f453e7a0f7"
+     ]
+    },
+    {
+     "id": "5",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "201461fef5bf51b0"
+     ]
+    },
+    {
+     "id": "6",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "5fa3542f7a376963"
+     ]
+    },
+    {
+     "id": "7",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "ffb7389906fa61ee"
+     ]
+    },
+    {
+     "id": "8",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "54c546f1cece7491"
+     ]
+    },
+    {
+     "id": "9",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "171a6ab388528aac"
+     ]
+    },
+    {
+     "id": "10",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "ebc7a9417c643903"
+     ]
+    },
+    {
+     "id": "11",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "19334a11952cba13"
+     ]
+    },
+    {
+     "id": "12",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "684b608aa006beec"
+     ]
+    }
+   ]
+  },
+  "q2": {
+   "name": "testing",
+   "title": "Testing, coverage and static verification",
+   "type": "written",
+   "difficulty": "★★",
+   "style": "mcq",
+   "answer_file": "q2_testing.md",
+   "parts": [
+    {
+     "id": "1",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "4c8fde9502ae37f2"
+     ]
+    },
+    {
+     "id": "2",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "5f706296bd2f2038"
+     ]
+    },
+    {
+     "id": "3",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "bb41046900f9e69f"
+     ]
+    },
+    {
+     "id": "4",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "10ec65b1f67a1c4f"
+     ]
+    },
+    {
+     "id": "5",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "27b17a72eca869de"
+     ]
+    },
+    {
+     "id": "6",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "8cc713102d3c512e"
+     ]
+    },
+    {
+     "id": "7",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "a8fff6f95562f581"
+     ]
+    },
+    {
+     "id": "8",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "bc109b5c3f257d96"
+     ]
+    },
+    {
+     "id": "9",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "c985085825b065a5"
+     ]
+    },
+    {
+     "id": "10",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "15f69ecebcb434d8"
+     ]
+    },
+    {
+     "id": "11",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "88737f02e7794992"
+     ]
+    },
+    {
+     "id": "12",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "6c9c155bfd61d242"
+     ]
+    }
+   ]
+  },
+  "q3": {
+   "name": "requirements_design",
+   "title": "Requirements, modelling and design",
+   "type": "written",
+   "difficulty": "★★",
+   "style": "mcq",
+   "answer_file": "q3_requirements_design.md",
+   "parts": [
+    {
+     "id": "1",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "a9c6f23a0ac6d106"
+     ]
+    },
+    {
+     "id": "2",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "409edd0eca9b1eab"
+     ]
+    },
+    {
+     "id": "3",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "63951fce8f68e909"
+     ]
+    },
+    {
+     "id": "4",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "0b27d256972c12c5"
+     ]
+    },
+    {
+     "id": "5",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "2d48fde992d0777c"
+     ]
+    },
+    {
+     "id": "6",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "db58852ed5121953"
+     ]
+    },
+    {
+     "id": "7",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "4645429a6c47e601"
+     ]
+    },
+    {
+     "id": "8",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "c6ffe474403f5672"
+     ]
+    },
+    {
+     "id": "9",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "93f49d40bc049332"
+     ]
+    },
+    {
+     "id": "10",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "a5c3f33194cd1e00"
+     ]
+    },
+    {
+     "id": "11",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "433835ae3428bfdd"
+     ]
+    },
+    {
+     "id": "12",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "fca9e9f8230d1478"
+     ]
+    }
+   ]
+  },
+  "q4": {
+   "name": "http_auth",
+   "title": "HTTP, auth, persistence and errors",
+   "type": "written",
+   "difficulty": "★★",
+   "style": "mcq",
+   "answer_file": "q4_http_auth.md",
+   "parts": [
+    {
+     "id": "1",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "d965a25a04758db9"
+     ]
+    },
+    {
+     "id": "2",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "4e3fc8574e167b09"
+     ]
+    },
+    {
+     "id": "3",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "1f1fbc33b518fe40"
+     ]
+    },
+    {
+     "id": "4",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "0d4112430ffbef1b"
+     ]
+    },
+    {
+     "id": "5",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "0c8aa420e65c8f37"
+     ]
+    },
+    {
+     "id": "6",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "e6e208fd633f0674"
+     ]
+    },
+    {
+     "id": "7",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "da7e801f50f2db82"
+     ]
+    },
+    {
+     "id": "8",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "b770d1b8927aba4a"
+     ]
+    },
+    {
+     "id": "9",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "fed03ea9ca38d2a2"
+     ]
+    },
+    {
+     "id": "10",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "e6f1e77ad9db9d72"
+     ]
+    },
+    {
+     "id": "11",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "633d54ac944853ab"
+     ]
+    },
+    {
+     "id": "12",
+     "mode": "letters",
+     "format": "letters, e.g. B or A C D",
+     "hashes": [
+      "6b4bda7bf56d49c5"
+     ]
+    }
+   ]
+  },
+  "q5": {
+   "name": "numbers",
+   "title": "Numbers, classifications and status codes",
+   "type": "written",
+   "difficulty": "★★",
+   "answer_file": "q5_numbers.txt",
+   "parts": [
+    {
+     "id": "a",
+     "mode": "int",
+     "format": "a number",
+     "hashes": [
+      "1adb8cc7b625b463"
+     ]
+    },
+    {
+     "id": "b",
+     "mode": "int",
+     "format": "a number",
+     "hashes": [
+      "c8234503effa36d2"
+     ]
+    },
+    {
+     "id": "c",
+     "mode": "int",
+     "format": "a number",
+     "hashes": [
+      "89557a4287f50e04"
+     ]
+    },
+    {
+     "id": "d",
+     "mode": "int",
+     "format": "a number",
+     "hashes": [
+      "ca66bbf7f6d9a966"
+     ]
+    },
+    {
+     "id": "e",
+     "mode": "int",
+     "format": "a number",
+     "hashes": [
+      "72d257a12fa21521"
+     ]
+    },
+    {
+     "id": "f",
+     "mode": "int",
+     "format": "a number",
+     "hashes": [
+      "efe283e08586225f"
+     ]
+    },
+    {
+     "id": "g",
+     "mode": "int",
+     "format": "a number",
+     "hashes": [
+      "5ec6e0bed735c9e5"
+     ]
+    },
+    {
+     "id": "h",
+     "mode": "exact",
+     "format": "F or N",
+     "hashes": [
+      "2a50b8252c1dc656",
+      "43d52b4040165cfd"
+     ]
+    },
+    {
+     "id": "i",
+     "mode": "exact",
+     "format": "F or N",
+     "hashes": [
+      "59ac258424a7a45f",
+      "dd797ae25f8c6f15",
+      "70c87b8cd94ea907",
+      "c5720056a0e891b1"
+     ]
+    },
+    {
+     "id": "j",
+     "mode": "exact",
+     "format": "F or N",
+     "hashes": [
+      "2c16779612a58d20",
+      "d307310d9426232e",
+      "5e2b372940d8c799",
+      "c2b4a0ba9ede90f5"
+     ]
+    },
+    {
+     "id": "k",
+     "mode": "exact",
+     "format": "F or N",
+     "hashes": [
+      "aba0ecbc4ad66228",
+      "6f21fb4fa30813a4"
+     ]
+    },
+    {
+     "id": "l",
+     "mode": "exact",
+     "format": "F or N",
+     "hashes": [
+      "855aa1b699e77a43",
+      "7066c4c65f236ad4",
+      "f3ed3f5b1eea72f8",
+      "79564b02b990729c"
+     ]
+    },
+    {
+     "id": "m",
+     "mode": "int",
+     "format": "a status code",
+     "hashes": [
+      "b3c389e787139b6a"
+     ]
+    },
+    {
+     "id": "n",
+     "mode": "int",
+     "format": "a status code",
+     "hashes": [
+      "359ab72e2c4fd3eb"
+     ]
+    },
+    {
+     "id": "o",
+     "mode": "int",
+     "format": "a status code",
+     "hashes": [
+      "a816b2507ddbc948"
+     ]
+    },
+    {
+     "id": "p",
+     "mode": "int",
+     "format": "a status code",
+     "hashes": [
+      "e3627317b86e657a"
+     ]
+    },
+    {
+     "id": "q",
+     "mode": "exact",
+     "format": "verification / validation",
+     "hashes": [
+      "96ffed53c80a7c2d"
+     ]
+    },
+    {
+     "id": "r",
+     "mode": "exact",
+     "format": "verification / validation",
+     "hashes": [
+      "b55b6bda3ef50c23"
+     ]
+    },
+    {
+     "id": "s",
+     "mode": "exact",
+     "format": "verification / validation",
+     "hashes": [
+      "0a3228e1df84b238"
+     ]
+    },
+    {
+     "id": "t",
+     "mode": "exact",
+     "format": "verification / validation",
+     "hashes": [
+      "a2fe6582e373fc14"
+     ]
+    }
+   ]
+  }
+ }
+}

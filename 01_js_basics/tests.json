@@ -1,0 +1,15 @@
+{
+  "topic": "01",
+  "title": "JavaScript Basics",
+  "order": ["q1", "q2", "q3", "q4"],
+  "problems": {
+    "q1": {"name": "strings", "title": "Assorted strings", "type": "code", "difficulty": "★",
+           "student_files": ["q1_strings.ts"], "autotests": ["autotests/q1.test.ts"]},
+    "q2": {"name": "frequency", "title": "Counting characters", "type": "code", "difficulty": "★★",
+           "student_files": ["q2_frequency.ts"], "autotests": ["autotests/q2.test.ts"]},
+    "q3": {"name": "arrays", "title": "Assorted arrays", "type": "code", "difficulty": "★★",
+           "student_files": ["q3_arrays.ts"], "autotests": ["autotests/q3.test.ts"]},
+    "q4": {"name": "objects", "title": "Students as objects", "type": "code", "difficulty": "★★",
+           "student_files": ["q4_objects.ts"], "autotests": ["autotests/q4.test.ts"]}
+  }
+}

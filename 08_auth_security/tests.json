@@ -1,0 +1,11 @@
+{
+  "topic": "08",
+  "title": "Auth and Security",
+  "order": ["q1", "q2"],
+  "problems": {
+    "q1": {"name": "passwords", "title": "Salted password storage", "type": "code", "difficulty": "★★",
+           "student_files": ["q1_passwords.ts"], "autotests": ["autotests/q1.test.ts"]},
+    "q2": {"name": "tokens", "title": "Signed tokens and permissions", "type": "code", "difficulty": "★★★",
+           "student_files": ["q2_tokens.ts"], "autotests": ["autotests/q2.test.ts"]}
+  }
+}

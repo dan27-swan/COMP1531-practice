@@ -1,0 +1,23 @@
+{
+  "topic": "07",
+  "title": "Writing HTTP Tests",
+  "order": ["q1", "q2"],
+  "problems": {
+    "q1": {"name": "rides", "title": "Theme park: 100% server coverage", "type": "http-tests", "difficulty": "★★",
+           "student_files": ["q1_server.test.ts"], "server": "q1_server.ts",
+           "coverage": {"files": ["q1_server.ts", "q1_rides.ts"], "min": {"statements": 100}},
+           "manual": ["tests go through HTTP only (no importing q1_rides.ts)"]},
+    "q2": {"name": "shop", "title": "Shop API: catch the buggy servers", "type": "http-tests", "difficulty": "★★★",
+           "student_files": ["q2_server.test.ts"], "server": "q2_server.ts",
+           "scratch_files": ["q2_server.ts", "q2_shop.ts"],
+           "mutants": [
+             {"id": 1, "file": "07/q2/m1.ts", "target": "q2_shop.ts", "hint": "the smallest price that's allowed"},
+             {"id": 2, "file": "07/q2/m2.ts", "target": "q2_shop.ts", "hint": "the order of the product list"},
+             {"id": 3, "file": "07/q2/m3.ts", "target": "q2_shop.ts", "hint": "a product priced exactly at maxPrice"},
+             {"id": 4, "file": "07/q2/m4.ts", "target": "q2_shop.ts", "hint": "adding the same product to the cart twice"},
+             {"id": 5, "file": "07/q2/m5.ts", "target": "q2_shop.ts", "hint": "how the total is calculated"},
+             {"id": 6, "file": "07/q2/m6.ts", "target": "q2_shop.ts", "hint": "what /clear resets"},
+             {"id": 7, "file": "07/q2/m7.ts", "target": "q2_server.ts", "hint": "the status code for a product that doesn't exist"}
+           ]}
+  }
+}
