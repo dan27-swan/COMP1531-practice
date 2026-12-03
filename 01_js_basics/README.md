@@ -6,6 +6,14 @@ your string, array and object idioms are automatic, so this topic drills exactly
 
 **Your vault notes for this topic:** [Arrays](obsidian://open?vault=COMP1531%20Vault&file=02%20JavaScript/Arrays) · [Objects](obsidian://open?vault=COMP1531%20Vault&file=02%20JavaScript/Objects) · [Data Types and Type Coercion](obsidian://open?vault=COMP1531%20Vault&file=02%20JavaScript/Data%20Types%20and%20Type%20Coercion) · [JS and TS Syntax Reference](obsidian://open?vault=COMP1531%20Vault&file=_Reference/JS%20and%20TS%20Syntax%20Reference)
 
+**🎥 Videos for this topic** (all of them are also in your vault's [Video Guide](obsidian://open?vault=COMP1531%20Vault&file=_Reference/Video%20Guide)):
+
+No video of its own: these are warm-ups on basics you already know. If array methods feel rusty, the one below (from topic 02) covers them.
+
+| Video | Channel | Length | Helps with |
+|---|---|---|---|
+| [Higher Order Functions JavaScript](https://www.youtube.com/watch?v=7BeT6lsudL4) | Dave Gray | 11 min | q3, q4: `map`, `filter`, `reduce` and `forEach`, each beside its loop version |
+
 | # | Problem | Type | Difficulty | Time | Exam link |
 |---|---|---|---|---|---|
 | q1 | [Assorted strings](#q1--assorted-strings) | code | ★ | ~10 min | like exam Q21 |

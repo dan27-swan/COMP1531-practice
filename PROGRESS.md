@@ -8,8 +8,8 @@ The agent updates this after each problem, and you can too. Status: ⬜ not star
 
 | Problem | Type | Difficulty | Status | Clues | Help | Time | Notes |
 |---|---|---|---|---|---|---|---|
-| `01 q1` Assorted strings | code | ★ | ⬜ |  |  |  |  |
-| `01 q2` Counting characters | code | ★★ | ⬜ |  |  |  |  |
+| `01 q1` Assorted strings | code | ★ | ✅ |  | 2 | ~20m | regex [a-z0-9] is one char class ([a-z][0-9] is 2 chars); remember .toLowerCase() on both sides |
+| `01 q2` Counting characters | code | ★★ | ✅ |  | 3 | ~25m | Object.keys reorders integer-like keys; loop for (const ch of s) for ties; watch missing () on methods |
 | `01 q3` Assorted arrays | code | ★★ | ⬜ |  |  |  |  |
 | `01 q4` Students as objects | code | ★★ | ⬜ |  |  |  |  |
 
@@ -34,14 +34,14 @@ The agent updates this after each problem, and you can too. Status: ⬜ not star
 | Problem | Type | Difficulty | Status | Clues | Help | Time | Notes |
 |---|---|---|---|---|---|---|---|
 | `04 q1` Validate, then throw | code | ★ | ⬜ |  |  |  |  |
-| `04 q2` From exceptions to status codes | code | ★★ | ⬜ |  |  |  |  |
+| `04 q2` From exceptions to status codes | code | ★★ | ✅ |  | 2 | ~25m | Object.values(record).find(...) on Record<string, T>; return target.name not requester.name |
 | `04 q3` EAFP with files | code | ★★ | ⬜ |  |  |  |  |
 
 ## 05 · Writing Unit Tests
 
 | Problem | Type | Difficulty | Status | Clues | Help | Time | Notes |
 |---|---|---|---|---|---|---|---|
-| `05 q1` 100% coverage | write tests | ★ | ⬜ |  |  |  |  |
+| `05 q1` 100% coverage | write tests | ★ | ✅ |  | 1 | ~20m | one call per test(...); expect(() => fn()).toThrow(...) needs the arrow; test.each for cases |
 | `05 q2` Catch the buggy password checkers | write tests | ★★ | ⬜ |  |  |  |  |
 | `05 q3` Test a stateful module | write tests | ★★ | ⬜ |  |  |  |  |
 
@@ -50,7 +50,7 @@ The agent updates this after each problem, and you can too. Status: ⬜ not star
 | Problem | Type | Difficulty | Status | Clues | Help | Time | Notes |
 |---|---|---|---|---|---|---|---|
 | `06 q1` params, query and body | server | ★ | ⬜ |  |  |  |  |
-| `06 q2` Gym classes API from a swagger file | server | ★★ | ⬜ |  |  |  |  |
+| `06 q2` Gym classes API from a swagger file | server | ★★ | ✅ |  | 2 | ~50m | findIndex returns -1 not undefined; nextId never goes backwards on remove; req.query not in route path |
 | `06 q3` Notes API with authentication | server | ★★★ | ⬜ |  |  |  |  |
 | `06 q4` Make it persist | server | ★★ | ⬜ |  |  |  |  |
 

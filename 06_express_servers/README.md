@@ -10,6 +10,17 @@ To try your server by hand: `npx tsx 06_express_servers/q1_server.ts`, then use 
 
 **Your vault notes for this topic:** [Express Servers](obsidian://open?vault=COMP1531%20Vault&file=09%20HTTP%20Servers%20and%20APIs/Express%20Servers) · [Sending Data - params query body](obsidian://open?vault=COMP1531%20Vault&file=09%20HTTP%20Servers%20and%20APIs/Sending%20Data%20-%20params%20query%20body) · [HTTP Status Codes](obsidian://open?vault=COMP1531%20Vault&file=09%20HTTP%20Servers%20and%20APIs/HTTP%20Status%20Codes) · [Swagger and OpenAPI](obsidian://open?vault=COMP1531%20Vault&file=09%20HTTP%20Servers%20and%20APIs/Swagger%20and%20OpenAPI) · [Persistence](obsidian://open?vault=COMP1531%20Vault&file=10%20Persistence%20and%20Exceptions/Persistence) · [HTTP Reference](obsidian://open?vault=COMP1531%20Vault&file=_Reference/HTTP%20Reference)
 
+**🎥 Videos for this topic** (all of them are also in your vault's [Video Guide](obsidian://open?vault=COMP1531%20Vault&file=_Reference/Video%20Guide)):
+
+| Video | Channel | Length | Helps with |
+|---|---|---|---|
+| [RESTful APIs in 100 Seconds // Build an API with Node.js Express](https://www.youtube.com/watch?v=-MTSQjw5DrM) | Fireship | 11 min | q1, q2: building an Express API from scratch |
+| [What is a REST API?](https://www.youtube.com/watch?v=lsMQRaeKNDk) | IBM Technology | 9 min | q1, q2: resources, verbs, JSON and statelessness |
+| [REST API and OpenAPI: It's Not an Either/Or Question](https://www.youtube.com/watch?v=pRS9LRBgjYg) | IBM Technology | 9 min | q2: what a swagger/OpenAPI file is and how to read one |
+| [Learn HTTP Status Codes In 10 Minutes](https://www.youtube.com/watch?v=wJa5CTIFj7U) | Web Dev Simplified | 10 min | q2, q3: which status code when |
+| [Authorization vs Authentication – What's the Difference?](https://www.youtube.com/watch?v=85BBfKo6bdo) | Roberts Dev Talk | 6 min | q3: authentication (401) vs authorisation (403) |
+| [Password Storage Tier List](https://www.youtube.com/watch?v=qgpsIBLvrGY) | Studying With Alex | 10 min | q3: why you salt and hash |
+
 | # | Problem | Type | Difficulty | Time | Exam link |
 |---|---|---|---|---|---|
 | q1 | [params, query and body](#q1--params-query-and-body) | server | ★ | ~15 min | warm-up for Q23–Q24 |

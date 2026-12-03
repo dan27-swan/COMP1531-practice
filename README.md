@@ -62,6 +62,10 @@ time, do those first.
 - **Theory sets (09, mock MCQ):** answer in the file, run the check. It says which answers are wrong **without
   revealing the right ones**, because it only stores hashes of them.
 - **Short answers (10, mock Q16–20):** can't be auto-marked. Ask the tutor agent: *"mark 10 q3"*.
+- **Videos:** each topic README has a 🎥 table of short YouTube videos (4–15 min) and says which question each
+  one helps with. They're the same ones as your vault's *Video Guide*; if you're short on time, start with the six
+  at the top of that note (cyclomatic complexity, coverage, FR vs NFR, delivery vs deployment, password storage,
+  coupling and cohesion).
 
 ## Working with the tutor agent
 

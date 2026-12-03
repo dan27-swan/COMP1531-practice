@@ -12,6 +12,13 @@ because the checker picks a free port. To run your tests by hand: start the serv
 
 **Your vault notes for this topic:** [Testing HTTP Servers](obsidian://open?vault=COMP1531%20Vault&file=09%20HTTP%20Servers%20and%20APIs/Testing%20HTTP%20Servers) · [Code Coverage](obsidian://open?vault=COMP1531%20Vault&file=06%20Testing%20and%20Verification/Code%20Coverage) · [HTTP Status Codes](obsidian://open?vault=COMP1531%20Vault&file=09%20HTTP%20Servers%20and%20APIs/HTTP%20Status%20Codes) · [HTTP Reference](obsidian://open?vault=COMP1531%20Vault&file=_Reference/HTTP%20Reference)
 
+**🎥 Videos for this topic** (all of them are also in your vault's [Video Guide](obsidian://open?vault=COMP1531%20Vault&file=_Reference/Video%20Guide)):
+
+| Video | Channel | Length | Helps with |
+|---|---|---|---|
+| [White Box Testing: Statement vs Branch Coverage](https://www.youtube.com/watch?v=WADiENZfQB4) | QA Stickman | 4 min | q1: statement vs branch coverage |
+| [Learn HTTP Status Codes In 10 Minutes](https://www.youtube.com/watch?v=wJa5CTIFj7U) | Web Dev Simplified | 10 min | q2: the status code of every error you test |
+
 | # | Problem | Type | Difficulty | Time | Exam link |
 |---|---|---|---|---|---|
 | q1 | [Theme park: 100% server coverage](#q1--theme-park-100-server-coverage) | write HTTP tests | ★★ | ~20 min | **practice exam Q25b** |

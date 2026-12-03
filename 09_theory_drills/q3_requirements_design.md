@@ -3,7 +3,7 @@
 #   single-select:  # 3. B        multi-select (write every correct letter):  # 4. A C D
 # Check: python3 check.py 09 q3
 
-# 1.
+# 1. 
 1. Which is the best requirement statement?
    A) The system must be easy to use
    B) The system shall be robust

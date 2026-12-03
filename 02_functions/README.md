@@ -6,6 +6,12 @@ you have to use them; q2 makes you build them, which is the best way to understa
 
 **Your vault notes for this topic:** [map filter reduce](obsidian://open?vault=COMP1531%20Vault&file=03%20Functions/map%20filter%20reduce) · [First-Class Functions and Callbacks](obsidian://open?vault=COMP1531%20Vault&file=03%20Functions/First-Class%20Functions%20and%20Callbacks) · [Higher-Order Functions](obsidian://open?vault=COMP1531%20Vault&file=03%20Functions/Higher-Order%20Functions) · [Function Syntax and Arrow Functions](obsidian://open?vault=COMP1531%20Vault&file=03%20Functions/Function%20Syntax%20and%20Arrow%20Functions)
 
+**🎥 Videos for this topic** (all of them are also in your vault's [Video Guide](obsidian://open?vault=COMP1531%20Vault&file=_Reference/Video%20Guide)):
+
+| Video | Channel | Length | Helps with |
+|---|---|---|---|
+| [Higher Order Functions JavaScript](https://www.youtube.com/watch?v=7BeT6lsudL4) | Dave Gray | 11 min | q1, q2: what each method does, with the classic-loop version beside it. Watch before q2 |
+
 | # | Problem | Type | Difficulty | Time | Exam link |
 |---|---|---|---|---|---|
 | q1 | [Orders without loops](#q1--orders-without-loops) | code | ★ | ~12 min | like exam Q21–22 (restricted) |

@@ -8,6 +8,14 @@ and line coverage"*.
 
 **Your vault notes for this topic:** [Vitest](obsidian://open?vault=COMP1531%20Vault&file=06%20Testing%20and%20Verification/Vitest) · [Code Coverage](obsidian://open?vault=COMP1531%20Vault&file=06%20Testing%20and%20Verification/Code%20Coverage) · [Black-Box Testing and Design by Contract](obsidian://open?vault=COMP1531%20Vault&file=06%20Testing%20and%20Verification/Black-Box%20Testing%20and%20Design%20by%20Contract) · [Vitest Reference](obsidian://open?vault=COMP1531%20Vault&file=_Reference/Vitest%20Reference)
 
+**🎥 Videos for this topic** (all of them are also in your vault's [Video Guide](obsidian://open?vault=COMP1531%20Vault&file=_Reference/Video%20Guide)):
+
+| Video | Channel | Length | Helps with |
+|---|---|---|---|
+| [Unit Testing (Vitest) #1 – What is Unit Testing?](https://www.youtube.com/watch?v=XdDZKeM5_pQ) | Net Ninja | 11 min | q2, q3: what a unit test is, in Vitest itself |
+| [Unit Testing (Vitest) #2 – Writing Your First Test](https://www.youtube.com/watch?v=9Op6lK4wnRE) | Net Ninja | 15 min | q2, q3: writing `describe`/`test`/`expect` from scratch |
+| [White Box Testing: Statement vs Branch Coverage](https://www.youtube.com/watch?v=WADiENZfQB4) | QA Stickman | 4 min | q1: statement vs branch coverage on one small function. Watch this first |
+
 | # | Problem | Type | Difficulty | Time | Exam link |
 |---|---|---|---|---|---|
 | q1 | [100% coverage](#q1--100-coverage) | write tests | ★ | ~12 min | practice exam Q25a |

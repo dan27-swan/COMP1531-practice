@@ -7,6 +7,12 @@ The exam runs `npm run tsc` as one of its autotests, and the theory half asks ab
 
 **Your vault notes for this topic:** [TypeScript](obsidian://open?vault=COMP1531%20Vault&file=07%20Static%20Verification/TypeScript) · [Type Safety](obsidian://open?vault=COMP1531%20Vault&file=07%20Static%20Verification/Type%20Safety) · [Data Types and Type Coercion](obsidian://open?vault=COMP1531%20Vault&file=02%20JavaScript/Data%20Types%20and%20Type%20Coercion) · [JS and TS Syntax Reference](obsidian://open?vault=COMP1531%20Vault&file=_Reference/JS%20and%20TS%20Syntax%20Reference)
 
+**🎥 Videos for this topic** (all of them are also in your vault's [Video Guide](obsidian://open?vault=COMP1531%20Vault&file=_Reference/Video%20Guide)):
+
+| Video | Channel | Length | Helps with |
+|---|---|---|---|
+| [TypeScript – The Basics](https://www.youtube.com/watch?v=ahCwqrYpIuM) | Fireship | 12 min | q1–q3: annotations, unions and interfaces, and why types pay off |
+
 | # | Problem | Type | Difficulty | Time | Exam link |
 |---|---|---|---|---|---|
 | q1 | [Add the types](#q1--add-the-types) | code | ★ | ~10 min | `npm run tsc` |

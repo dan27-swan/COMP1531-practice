@@ -6,6 +6,14 @@ Pure functions, no server, so you can focus on the ideas the theory questions as
 
 **Your vault notes for this topic:** [Password Hashing and Salting](obsidian://open?vault=COMP1531%20Vault&file=11%20Auth%20and%20Security/Password%20Hashing%20and%20Salting) · [Encryption vs Hashing](obsidian://open?vault=COMP1531%20Vault&file=11%20Auth%20and%20Security/Encryption%20vs%20Hashing) · [Tokens and Sessions](obsidian://open?vault=COMP1531%20Vault&file=11%20Auth%20and%20Security/Tokens%20and%20Sessions) · [Authentication vs Authorisation](obsidian://open?vault=COMP1531%20Vault&file=11%20Auth%20and%20Security/Authentication%20vs%20Authorisation)
 
+**🎥 Videos for this topic** (all of them are also in your vault's [Video Guide](obsidian://open?vault=COMP1531%20Vault&file=_Reference/Video%20Guide)):
+
+| Video | Channel | Length | Helps with |
+|---|---|---|---|
+| [Password Storage Tier List](https://www.youtube.com/watch?v=qgpsIBLvrGY) | Studying With Alex | 10 min | q1: plaintext → encryption → hashing → salting → bcrypt |
+| [Authorization vs Authentication – What's the Difference?](https://www.youtube.com/watch?v=85BBfKo6bdo) | Roberts Dev Talk | 6 min | q2: who are you (401) vs are you allowed (403) |
+| [What Is JWT and Why Should You Use JWT](https://www.youtube.com/watch?v=7Q17ubqLfaM) | Web Dev Simplified | 15 min | q2: sessions vs tokens, and how a signature stops tampering |
+
 | # | Problem | Type | Difficulty | Time | Exam link |
 |---|---|---|---|---|---|
 | q1 | [Salted password storage](#q1--salted-password-storage) | code | ★★ | ~15 min | hashing MCQs, 06 q3 |

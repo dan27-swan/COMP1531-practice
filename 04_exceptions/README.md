@@ -6,6 +6,13 @@ LBYL and error types. q2 is the exact pattern behind every Express route you'll 
 
 **Your vault notes for this topic:** [Exceptions](obsidian://open?vault=COMP1531%20Vault&file=10%20Persistence%20and%20Exceptions/Exceptions) · [EAFP vs LBYL](obsidian://open?vault=COMP1531%20Vault&file=10%20Persistence%20and%20Exceptions/EAFP%20vs%20LBYL) · [Types of Errors](obsidian://open?vault=COMP1531%20Vault&file=10%20Persistence%20and%20Exceptions/Types%20of%20Errors) · [Persistence](obsidian://open?vault=COMP1531%20Vault&file=10%20Persistence%20and%20Exceptions/Persistence)
 
+**🎥 Videos for this topic** (all of them are also in your vault's [Video Guide](obsidian://open?vault=COMP1531%20Vault&file=_Reference/Video%20Guide)):
+
+| Video | Channel | Length | Helps with |
+|---|---|---|---|
+| [JavaScript Error handling in 9 minutes!](https://www.youtube.com/watch?v=NwoAZF66_Go) | Bro Code | 9 min | q1, q3: `try`/`catch`/`finally` and throwing your own errors |
+| [Learn HTTP Status Codes In 10 Minutes](https://www.youtube.com/watch?v=wJa5CTIFj7U) | Web Dev Simplified | 10 min | q2: status codes class by class, including 401 vs 403 |
+
 | # | Problem | Type | Difficulty | Time | Exam link |
 |---|---|---|---|---|---|
 | q1 | [Validate, then throw](#q1--validate-then-throw) | code | ★ | ~10 min | error order in a spec |
